@@ -1,0 +1,6 @@
+id=keda
+name=Xentra Disable Thermal Universal
+version=v1.0 Stable
+versionCode=1
+author=Keda
+description=turn off thermal at software level
