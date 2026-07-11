@@ -1,15 +1,11 @@
-## Xentra Disable thermal Universal
+## Description
 
-This module serves to disable ```thermal zones```,```thermal HAL```, and ```thermal daemon`` on many Android phones.
+This module serves to disable **thermal zones**, **thermal HAL**, and **thermal daemon** on many Android phones. Keep in mind that your device may overheat while using this module, so use it wisely and at your own risk.
 
 ## Requirements
 
-anything that supports ```magisk`` module
-
-## disclaimer
-
-- Use at your own risk
+magisk 28.1 or higher
 
 ## credit
 
-- Author : [Keda](https://github.com/XraveMC)
+- Author : [KedaMC](https://github.com/XraveMC)
