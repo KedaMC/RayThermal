@@ -21,8 +21,6 @@ thermal() {
     done
 ) &
 
-sleep 30
+sleep 20
 
 stop thermal-engine
-stop perf-hal-2-2
-stop vendor.power-hal-1-0
