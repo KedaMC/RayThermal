@@ -1,16 +1,6 @@
 ## Description
 
-This module is used to disable **thermal zones**, **thermal HAL**, and **thermal daemon** on many Android phones. As a result, your device may overheat even when idle; use at your own risk.
+This module disables the thermal daemon using the mqsas exploit method, this method only works on Xiaomi with hyperOS 1/2 android 15
 
 ## Requirements
-
-```magisk v28.1 or higher```
-
-## Disclaimer
-
-I'm not responsible for any phones that suffer a hard brick due to overheating caused by using this module.
-
-## Credit
-
-- Author: [KedaMC](https://github.com/XraveMC)
-
+[Shizuku Next](https://github.com/rushiranpise/Shizuku-Next),or [AxManager](https://github.com/fahrez182/AxManager)
